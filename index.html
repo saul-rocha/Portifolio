@@ -1,188 +1,291 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portifólio de Saul Rocha: pesquisador em Mineração de Dados, desenvolvedor e mestre em Ciência da Computação.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Space+Grotesk:wght@400;500;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="styles/style.css">
-    <script language="javascript" src="scripts/script.js"></script>
-    <title>Saul Rocha</title>
+    <script defer src="scripts/script.js"></script>
+    <title>Saul Rocha | Mineração de Dados e Pesquisa</title>
 </head>
 
 <body>
-    <div id="site-content">
-        <header>
-            <nav id="navbar">
+    <a class="skip-link" href="#principal">Pular para o conteúdo principal</a>
+
+    <header class="topbar" id="topo">
+        <div class="container topbar-inner">
+            <a class="brand" href="#inicio" aria-label="Voltar ao início">Saul Rocha</a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal"
+                aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="menu-principal" class="menu" aria-label="Navegação principal">
                 <ul>
-                    <li><a href="#home">Início</a></li>
-                    <li><a href="#sobre-mim">Sobre</a></li>
-                    <li><a href="#formation">Formação</a></li>
-                    <li><a href="#services">Serviços</a></li>
-                    <li><a href="#projects">Projetos</a></li>
-                    <li><a href="#contact">Contate-me</a></li>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#formacao">Formação</a></li>
+                    <li><a href="#atuacao">Atuação</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#publicacoes">Publicações</a></li>
+                    <li><a href="#contato">Contato</a></li>
                 </ul>
             </nav>
+        </div>
+    </header>
 
-        </header>
+    <main id="principal">
+        <section id="inicio" class="hero section-observed">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow">Front-End, Ciência de Dados e Pesquisa Aplicada</p>
+                    <h1>Transformo dados e software em soluções com impacto social e científico.</h1>
+                    <p class="hero-lead">
+                        Sou Saul Sousa da Rocha, mestre em Ciência da Computação (UFPI), com experiência em
+                        mineração de dados, processamento de linguagem natural e desenvolvimento de sistemas.
+                        Atualmente, atuo como desenvolvedor front-end na IAgro Solutions e sou sócio da CronometrAI,
+                        empresa de cronometragem esportiva.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#projetos">Ver projetos</a>
+                        <a class="btn btn-secondary" href="#contato">Entrar em contato</a>
+                    </div>
+                </div>
 
-        <section id="home">
-            <div class="background-right"></div>
-            <div class="perfil">
-                <h2>Olá, Meu Nome é</h2>
-                <h1>Saul Rocha</h1>
-                <h2 class="destaque">Cientista de Dados, Desenvolvedor Front-End & Pesquisador</h2>
-                <a id="btn-sobre" href="#sobre-mim">Saiba mais</a>
-
+                <figure class="hero-figure">
+                    <img src="img/perfil.jpeg" alt="Retrato de Saul Rocha">
+                </figure>
             </div>
-
         </section>
 
-        <section id="sobre-mim">
+        <section class="highlights" aria-label="Destaques profissionais">
+            <div class="container cards-grid">
+                <article class="card section-observed">
+                    <h2>Pesquisa em Dados e IA</h2>
+                    <p>Atuação em monitoramento e predição de criminalidade com dados gerados por usuários na web.</p>
+                </article>
 
+                <article class="card section-observed">
+                    <h2>Front-End em Startup</h2>
+                    <p>Atuação no desenvolvimento front-end de produto digital na IAgro Solutions.</p>
+                </article>
 
-            <div class="foto">
-
-                <img src="styles/capa1.jpg" alt="">
-
+                <article class="card section-observed">
+                    <h2>Produção Científica</h2>
+                    <p>Publicações em eventos como WebMedia, BraSNAM e ERCEMAPI, além de capítulo de livro pela SBC.
+                    </p>
+                </article>
             </div>
-
-            <div class="titulo">
-                <h2 class="destaque">Sobre mim</h2>
-                <h1>Quem sou eu</h1>
-                <p>Meu nome é Saul Rocha, sou Cientista de Dados, Desenvolvedor Front-End e Pesquisador.</p>
-
-                <p>Iniciei no mundo da programação em 2018. Atualmente estou trabalhando com Ciência
-                    de Dados em um projeto de pesquisa no laboratório de Pesquisas Avançadas em Análise de Dados
-                    (<a href="https://labpaad.com/">PAAD</a>) da Universidade Federal do Piauí. Além disso,
-                    também faço parte da equipe de voluntários do Departamento de Tecnologia da ONG
-                    <a href="https://www.amigosdacomunidade.org/conhe%C3%A7a-a-equipe">Amigos da Comunidade<a>.
-                </p>
-
-            </div>
-
         </section>
 
-        <section id="formation">
-
-            <div class="conteiner">
-                <img src="img/formation.png" alt="">
-                <div class="conteudo">
-                    <h2>Instituto Federal do Piauí, Paulistana-PI</h2>
-                    <h2>Nível Médio - Técnico </h2>
-                    <h2>2015 - 2018</h2>
-                    <h2>Técnico em mineração integrado ao ensino médio.</h2>
-
+        <section id="sobre" class="section-observed">
+            <div class="container section-grid">
+                <div>
+                    <p class="eyebrow">Sobre mim</p>
+                    <h2 class="section-title">Perfil profissional</h2>
+                    <p>
+                        Bacharel em Sistemas de Informação (UFPI) e mestre em Ciência da Computação (PPGCC/UFPI),
+                        com foco em serviços inteligentes para monitoramento e predição de índices de criminalidade.
+                    </p>
+                    <p>
+                        Minha atuação combina mineração de dados, processamento de linguagem natural e desenvolvimento
+                        de software em projetos de pesquisa, desenvolvimento tecnológico e extensão.
+                        No mercado, trabalho como desenvolvedor front-end na IAgro Solutions e também atuo como sócio
+                        da CronometrAI.
+                    </p>
+                    <p>Currículo Lattes atualizado em 19/11/2025.</p>
+                </div>
+                <div class="about-image">
+                    <img src="styles/capa1.jpg" alt="Ambiente de trabalho com tecnologia">
                 </div>
             </div>
+        </section>
 
-            <div class="conteiner">
-                <img src="img/formation.png" alt="">
-                <div class="conteudo">
-                    <h2>Universidade Federal do Piauí, Picos-PI</h2>
-                    <h2>Nível Superior </h2>
-                    <h2>2018 - 2023</h2>
-                    <h2>Bracharelado em Sistemas de Informação</h2>
+        <section id="formacao" class="section-observed">
+            <div class="container">
+                <p class="eyebrow">Formação acadêmica</p>
+                <h2 class="section-title">Trajetória de formação</h2>
 
+                <ol class="timeline" aria-label="Linha do tempo acadêmica">
+                    <li>
+                        <h3>Técnico em Mineração integrado ao Ensino Médio</h3>
+                        <p>Instituto Federal do Piauí (IFPI) - Campus Paulistana</p>
+                        <span>2015 - 2018</span>
+                    </li>
+                    <li>
+                        <h3>Bacharelado em Sistemas de Informação</h3>
+                        <p>Universidade Federal do Piauí (UFPI) - Picos</p>
+                        <span>2018 - 2023</span>
+                    </li>
+                    <li>
+                        <h3>Mestrado em Ciência da Computação</h3>
+                        <p>Universidade Federal do Piauí (UFPI) - Teresina</p>
+                        <span>2023.2 - 2025</span>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="atuacao" class="section-observed">
+            <div class="container">
+                <p class="eyebrow">Atuação</p>
+                <h2 class="section-title">Vínculos e atuação profissional</h2>
+
+                <div class="cards-grid compact">
+                    <article class="card">
+                        <h3>IAgro Solutions</h3>
+                        <p>Desenvolvedor Front-End em startup de tecnologia.</p>
+                    </article>
+                    <article class="card">
+                        <h3>CronometrAI</h3>
+                        <p>Sócio em empresa de cronometragem esportiva.</p>
+                    </article>
+                    <article class="card">
+                        <h3>FAPEPI</h3>
+                        <p>Bolsista de pós-graduação (mestrado), 2024.2 - 2025</p>
+                    </article>
+                    <article class="card">
+                        <h3>RNP</h3>
+                        <p>Bolsista de pesquisa e desenvolvimento, 2024 - atual (30h).</p>
+                    </article>
+                    <article class="card">
+                        <h3>UFPI</h3>
+                        <p>Bolsista de graduação (2020-2023).</p>
+                    </article>
                 </div>
             </div>
+        </section>
 
-            <div class="conteiner">
-                <img src="img/formation.png" alt="">
-                <div class="conteudo">
-                    <h2>Universidade Federal do Piauí, Picos-PI</h2>
-                    <h2>Pós-Graduação </h2>
-                    <h2>Em andamento</h2>
-                    <h2>Mestrado em Ciência da Computação</h2>
+        <section id="projetos" class="section-observed">
+            <div class="container">
+                <p class="eyebrow">Projetos e experiências</p>
+                <h2 class="section-title">Seleção de iniciativas</h2>
 
+                <div class="project-list">
+                    <article class="project-item">
+                        <h3>Inovação Tecnológica para um Futuro Mais Seguro e Eficaz</h3>
+                        <p class="project-meta">Projeto de Pesquisa | 2023 - Atual</p>
+                        <p>Pesquisa em IA, mineração de dados e redes de Petri com foco em segurança pública e análise
+                            de índices de criminalidade com conteúdo gerado por usuários na web.</p>
+                    </article>
+
+                    <article class="project-item">
+                        <h3>Serviços Inteligentes para Predição de Índices de Criminalidade Urbana</h3>
+                        <p class="project-meta">Projeto de Pesquisa | 2022 - 2023</p>
+                        <p>Projeto concluído com uso de fontes de dados abertas geradas por usuários na web para
+                            predição de criminalidade urbana.</p>
+                    </article>
+
+                    <article class="project-item">
+                        <h3>Caracterização de Índices de Criminalidade Urbana</h3>
+                        <p class="project-meta">Projeto de Pesquisa | 2021 - 2022</p>
+                        <p>Análise de dados da web para caracterização de padrões de criminalidade urbana.</p>
+                    </article>
+
+                    <article class="project-item">
+                        <h3>Avaliação de Ferramentas para Análise de Sentimento</h3>
+                        <p class="project-meta">Projeto de Pesquisa | 2021 - 2022</p>
+                        <p>Avaliação de ferramentas computacionais para análise de sentimento sobre violência urbana.
+                        </p>
+                    </article>
+
+                    <article class="project-item">
+                        <h3>ILIADA: A Nova Internet da Confiança</h3>
+                        <p class="project-meta">Projeto de Desenvolvimento Tecnológico | 2024 - Atual</p>
+                        <p>Pesquisa e desenvolvimento em blockchain, protocolos de rede, aplicações e identidade
+                            digital descentralizada (IDD).</p>
+                    </article>
+
+                    <article class="project-item">
+                        <h3>Treinamento para a OBI 2021</h3>
+                        <p class="project-meta">Projeto de Extensão | 2021</p>
+                        <p>Capacitação em algoritmos e programação para estudantes que participaram da Olimpíada
+                            Brasileira de Informática.</p>
+                    </article>
+
+                    <article class="project-item">
+                        <h3>Informática Básica para Todos: Entrando no Mundo Digital</h3>
+                        <p class="project-meta">Projeto de Extensão | 2020 - 2021</p>
+                        <p>Ações de inclusão digital com conteúdos introdutórios de informática para públicos diversos.
+                        </p>
+                    </article>
                 </div>
             </div>
-
         </section>
 
-        <section id="services">
-            <div>
-                <h2 class="destaque">Meus serviços</h2>
+        <section id="publicacoes" class="section-observed">
+            <div class="container">
+                <p class="eyebrow">Produção bibliográfica</p>
+                <h2 class="section-title">Publicações selecionadas</h2>
 
-                <h1>O que eu posso fazer</h1>
+                <div class="project-list">
+                    <article class="project-item">
+                        <h3>Capítulo de livro (ERCEMAPI 2024)</h3>
+                        <p class="project-meta">SBC | 2024</p>
+                        <p>Tokens não Fungíveis (NFTs): criação, comercialização, coleta e análise de dados na
+                            blockchain Ethereum e na OpenSea.</p>
+                    </article>
+                    <article class="project-item">
+                        <h3>Uso de Características Temporais e Semânticas para Detectar Eventos em Vídeos de
+                            Violência Urbana</h3>
+                        <p class="project-meta">WebMedia 2025</p>
+                    </article>
+                    <article class="project-item">
+                        <h3>Monitorando a Opinião Pública sobre Operações Policiais no Brasil via Comentários no
+                            YouTube</h3>
+                        <p class="project-meta">BraSNAM 2024</p>
+                    </article>
+                    <article class="project-item">
+                        <h3>Técnicas para Predição de Crimes Utilizando Dados Oficiais Considerando Tempo e Espaço</h3>
+                        <p class="project-meta">ERCEMAPI 2024</p>
+                    </article>
+                    <article class="project-item">
+                        <h3>Sentiment Analysis on Twitter Repercussion of Police Operations</h3>
+                        <p class="project-meta">WebMedia 2022</p>
+                    </article>
+                </div>
             </div>
         </section>
 
-        <h1>Projetos e Experiências</h1>
-        <section id="projects">
-            <div class="conteudo">
-                <h2>
-                    Comparação Entre o Britador de Martelos e o Moinho de
-                    Bolas no Produto Final da Gipsita
-                </h2>
-                <h2>Projeto de Pesquisa</h2>
-                <h2>IFPI Campus Paulistana</h2>
-                <h3>Projeto de pesquisa para saber sobre a eficiência dos dois equipamentos
-                    no tratamento e no produto final da gipsita</h3>
+        <section id="contato" class="contact section-observed">
+            <div class="container contact-box">
+                <div>
+                    <p class="eyebrow">Contato</p>
+                    <h2 class="section-title">Vamos construir algo relevante juntos</h2>
+                    <p>Disponível para colaboração em projetos de pesquisa, ciência de dados e desenvolvimento de
+                        software.</p>
+                </div>
+                <ul class="contact-links">
+                    <li><a href="https://github.com/saul-rocha" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </li>
+                    <li><a href="https://www.linkedin.com/in/saul-rocha-50b737188/" target="_blank"
+                            rel="noopener noreferrer">LinkedIn</a></li>
+                    <li><a href="http://lattes.cnpq.br/1695456190208013" target="_blank"
+                            rel="noopener noreferrer">Currículo Lattes</a></li>
+                    <li><a href="mailto:saul.rocha2001@ufpi.edu.br">saul.rocha2001@ufpi.edu.br</a></li>
+                    <li><a href="mailto:saul.rocha2001@outlook.com">saul.rocha2001@gmail.com</a></li>
+                </ul>
             </div>
-
-
-            <div class="conteudo">
-                <h2>
-                    Informática Básica Para Todos - Entrando no Mundo
-                    Digital
-                </h2>
-                <h2>Projeto de Extensão</h2>
-                <h2>UFPI - Picos Campus Senador Helvídio Nunes de Barros</h2>
-                <h3>Projeto de extensão ensinando informática básica através de vídeo aulas.</h3>
-            </div>
-
-            <div class="conteudo">
-                <h2>
-                    Treinamento para Olimpíada Brasileira de Informática (OBI 2021)
-                </h2>
-                <h2>Projeto de Extensão</h2>
-                <h2>UFPI - Picos Campus Senador Helvídio Nunes de Barros</h2>
-                <h3>Ministrante de aulas de algoritmos para treinamento e participação de jovens estudantes do ensino fundamental, médio, técnico e recém ingressantes no ensino superior na área de informática na etapa de programação da OBI 2021.</h3>
-            </div>
-
-
-            <div class="conteudo">
-                <h2>
-                    Predição de Crimes em Regiões Urbanas a partir de Múltiplas Fontes de Dados Geradas por Usuários na
-                    Web
-                </h2>
-                <h2>Projeto de Pesquisa</h2>
-                <h2>UFPI - Picos Campus Senador Helvídio Nunes de Barros</h2>
-                <h3>Projeto de pesquisa que visa predizer crimes em localidades urbanas utilizando ferramentas de
-                    machine learning e dados da Web.</h3>
-            </div>
-
-            <div class="conteudo">
-                <h2>
-                    Sistema de Controle de Pacientes ONG Amigos da Comunidade
-                </h2>
-                <h2>Projeto de Estágio</h2>
-                <h2>UFPI - Picos Campus Senador Helvídio Nunes de Barros</h2>
-                <h3>Desenvolvimento Front-End do sistema de controle de pacientes da ONG Amigos da Comunidade</h3>
-            </div>
-
-
         </section>
+    </main>
 
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> Saul Rocha. Todos os direitos reservados.</p>
+        </div>
+    </footer>
 
-        <footer>
-            <!-- contato -->
-            <!-- <div class="social">
-                <a href="https://github.com/saul-rocha" target="_blank"><img src="img/github.png" alt="Github"></a>
-                <a href="https://www.linkedin.com/in/saul-rocha-50b737188/" target="_blank"><img src="img/linkedin.png"
-                        alt="LinkedIn"></a>
-                <a href="./arquivos/curriculo.pdf" target="_blank"><img src="img/portifolio.png" alt="curriculo"></a>
-            </div> -->
-        </footer>
-    </div>
-
-
-    <a id="btn-top" href="#home"><img src="img/de-volta-ao-topo.png" alt=""></a>
-
-
-
-
+    <a id="btn-top" href="#inicio" aria-label="Voltar ao topo">Topo</a>
 </body>
 
 </html>

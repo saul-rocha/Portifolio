@@ -1,47 +1,68 @@
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-   anchor.addEventListener('click', function (e) {
-      e.preventDefault();
+document.addEventListener("DOMContentLoaded", () => {
+    const topbar = document.querySelector(".topbar");
+    const btnTop = document.getElementById("btn-top");
+    const year = document.getElementById("current-year");
+    const menuToggle = document.querySelector(".menu-toggle");
+    const menu = document.querySelector(".menu");
+    const menuLinks = document.querySelectorAll('.menu a[href^="#"]');
+    const revealElements = document.querySelectorAll(".section-observed");
+    const observedSections = document.querySelectorAll("section.section-observed[id]");
 
-      document.querySelector(this.getAttribute('href')).scrollIntoView({
-         behavior: 'smooth'
-      });
-   });
-});
+    if (year) {
+        year.textContent = new Date().getFullYear();
+    }
 
+    const syncScrollUI = () => {
+        const isScrolled = window.scrollY > 24;
+        topbar?.classList.toggle("scrolled", isScrolled);
+        btnTop?.classList.toggle("visible", window.scrollY > 420);
+    };
 
-// JavaScript para mostrar/ocultar o botão de "Voltar ao Topo"
-document.addEventListener('DOMContentLoaded', function () {
-   const btnTop = document.getElementById('btn-top');
+    syncScrollUI();
+    window.addEventListener("scroll", syncScrollUI, { passive: true });
 
-   window.addEventListener('scroll', function () {
-      if (window.scrollY > 200) {
-         btnTop.style.display = 'block';
-      } else {
-         btnTop.style.display = 'none';
-      }
-   });
+    menuToggle?.addEventListener("click", () => {
+        const expanded = menuToggle.getAttribute("aria-expanded") === "true";
+        menuToggle.setAttribute("aria-expanded", String(!expanded));
+        menu?.classList.toggle("open", !expanded);
+    });
 
-   btnTop.addEventListener('click', function () {
-      e.preventDefault();
-      window.scrollTo({ top: 0, behavior: 'smooth' }); // Rolagem suave até o topo
-   });
-});
+    menuLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+            menuToggle?.setAttribute("aria-expanded", "false");
+            menu?.classList.remove("open");
+        });
+    });
 
+    const sectionObserver = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("is-visible");
+                }
+            });
+        },
+        { threshold: 0.2 }
+    );
 
-// JavaScript para mostrar a barra de navegação no topo da tela quando o mouse passar por cima
-document.addEventListener('DOMContentLoaded', function () {
-   const header = document.querySelector('header');
-   const navbar = document.querySelector('nav');
-   const siteContent = document.getElementById('site-content');
+    revealElements.forEach((section) => sectionObserver.observe(section));
 
-   siteContent.addEventListener('mousemove', function (e) {
-      const mouseY = e.clientY;
-      if (mouseY < 60) {
-         header.style.top = '0';
-         navbar.style.top = '0';
-      } else {
-         navbar.style.top = '-60px';
-         header.style.top = '-60px';
-      }
-   });
+    const navObserver = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (!entry.isIntersecting) {
+                    return;
+                }
+
+                const currentId = entry.target.id;
+                menuLinks.forEach((link) => {
+                    const isCurrent = link.getAttribute("href") === `#${currentId}`;
+                    link.classList.toggle("active", isCurrent);
+                });
+            });
+        },
+        { threshold: 0.4, rootMargin: "-20% 0px -50% 0px" }
+    );
+
+    observedSections.forEach((section) => navObserver.observe(section));
 });
